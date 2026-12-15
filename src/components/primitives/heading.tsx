@@ -58,7 +58,8 @@ export function SectionHeading({
       {eyebrow ? (
         <p className="text-sm font-semibold tracking-wider text-highlight uppercase">{eyebrow}</p>
       ) : null}
-      <Heading level={level} id={id}>
+      {/* data-split: GSAP split-text reveal (SplitHeadings effect), static under lite / reduced motion. */}
+      <Heading level={level} id={id} data-split="">
         {title}
       </Heading>
       {subtitle ? <p className="text-lg text-muted-foreground">{subtitle}</p> : null}

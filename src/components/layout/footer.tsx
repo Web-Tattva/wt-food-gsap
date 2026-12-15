@@ -98,7 +98,18 @@ export function Footer({ site, legalPages }: FooterProps) {
       <div className="border-t">
         <Container className="flex flex-col gap-2 py-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>{copyrightText(site)}</p>
-          {site.compliance.gstin ? <p>{ui.footer.gstin}: {site.compliance.gstin}</p> : null}
+          <p className="flex flex-wrap gap-x-4">
+            {site.compliance.fssai ? (
+              <span>
+                {ui.footer.fssai}: {site.compliance.fssai}
+              </span>
+            ) : null}
+            {site.compliance.gstin ? (
+              <span>
+                {ui.footer.gstin}: {site.compliance.gstin}
+              </span>
+            ) : null}
+          </p>
         </Container>
       </div>
     </footer>

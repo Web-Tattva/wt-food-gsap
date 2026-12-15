@@ -18,20 +18,29 @@ import {
   faqsSchema,
   gallerySchema,
   legalSchema,
-  servicesSchema,
+  locationsSchema,
+  menuSchema,
+  offersSchema,
+  processSchema,
   siteSchema,
   statsSchema,
   teamSchema,
   testimonialsSchema,
+  trustBadgesSchema,
   type Faq,
   type GalleryItem,
   type LegalKey,
   type LegalPage,
-  type Service,
+  type Location,
+  type Menu,
+  type MenuItem,
+  type Offer,
+  type ProcessStep,
   type Site,
   type Stat,
   type TeamMember,
   type Testimonial,
+  type TrustBadge,
   type UiStrings,
 } from "./schema";
 import { fillTemplate } from "./template";
@@ -66,8 +75,12 @@ const loadSite = once(async () =>
 const loadLegal = once(async () =>
   parse("content/legal.json", legalSchema, (await import("@content/legal.json")).default),
 );
-const loadServices = once(async () =>
-  parse("data/services.json", servicesSchema, (await import("@data/services.json")).default),
+const loadMenu = once(async () => parse("data/menu.json", menuSchema, (await import("@data/menu.json")).default));
+const loadOffers = once(async () =>
+  parse("data/offers.json", offersSchema, (await import("@data/offers.json")).default),
+);
+const loadLocations = once(async () =>
+  parse("data/locations.json", locationsSchema, (await import("@data/locations.json")).default),
 );
 const loadTeam = once(async () =>
   parse("data/team.json", teamSchema, (await import("@data/team.json")).default),
@@ -84,6 +97,12 @@ const loadFaqs = once(async () =>
 );
 const loadGallery = once(async () =>
   parse("data/gallery.json", gallerySchema, (await import("@data/gallery.json")).default),
+);
+const loadTrustBadges = once(async () =>
+  parse("data/trust-badges.json", trustBadgesSchema, (await import("@data/trust-badges.json")).default),
+);
+const loadProcess = once(async () =>
+  parse("data/process.json", processSchema, (await import("@data/process.json")).default),
 );
 const loadStats = once(async () =>
   parse("data/stats.json", statsSchema, (await import("@data/stats.json")).default),
@@ -131,16 +150,32 @@ export async function getTemplateVars(): Promise<Record<string, string>> {
 /* Collections                                                                */
 /* -------------------------------------------------------------------------- */
 
-export async function getServices(): Promise<Service[]> {
-  return loadServices();
+/** The whole menu: categories (in display order), filter tags and dishes. */
+export async function getMenu(): Promise<Menu> {
+  return loadMenu();
 }
 
-export async function getFeaturedServices(): Promise<Service[]> {
-  return (await loadServices()).filter((s) => s.featured);
+/** Dishes flagged `featured` (home page). */
+export async function getFeaturedItems(): Promise<MenuItem[]> {
+  return (await loadMenu()).items.filter((i) => i.featured);
 }
 
-export async function getService(slug: string): Promise<Service | undefined> {
-  return (await loadServices()).find((s) => s.slug === slug);
+export async function getMenuItem(slug: string): Promise<MenuItem | undefined> {
+  return (await loadMenu()).items.find((i) => i.slug === slug);
+}
+
+/** Dishes by slug, in the order given (unknown slugs are skipped). */
+export async function getMenuItems(slugs: string[]): Promise<MenuItem[]> {
+  const items = (await loadMenu()).items;
+  return slugs.flatMap((s) => items.find((i) => i.slug === s) ?? []);
+}
+
+export async function getOffers(filter: { featured?: boolean } = {}): Promise<Offer[]> {
+  return (await loadOffers()).filter((o) => !filter.featured || o.featured);
+}
+
+export async function getLocations(): Promise<Location[]> {
+  return loadLocations();
 }
 
 export async function getTeam(): Promise<TeamMember[]> {
@@ -159,28 +194,16 @@ export async function getGallery(): Promise<GalleryItem[]> {
   return loadGallery();
 }
 
-export async function getStats(): Promise<Stat[]> {
-  return loadStats();
+export async function getTrustBadges(): Promise<TrustBadge[]> {
+  return loadTrustBadges();
 }
 
-/** Collections whose items have a slug and can be fetched one by one. */
-type SluggedCollections = {
-  services: Service;
-};
+export async function getProcessSteps(): Promise<ProcessStep[]> {
+  return loadProcess();
+}
 
-const itemResolvers: {
-  [C in keyof SluggedCollections]: (slug: string) => Promise<SluggedCollections[C] | undefined>;
-} = {
-  services: getService,
-};
-
-/** Generic single-item lookup by slug. Returns undefined when not found. */
-export async function getItem<C extends keyof SluggedCollections>(
-  collection: C,
-  slug: string,
-): Promise<SluggedCollections[C] | undefined> {
-  const resolve: (slug: string) => Promise<SluggedCollections[C] | undefined> = itemResolvers[collection];
-  return resolve(slug);
+export async function getStats(): Promise<Stat[]> {
+  return loadStats();
 }
 
 /* -------------------------------------------------------------------------- */

@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "first-order",
+    "highlight": "20% OFF",
+    "title": "Your first order",
+    "summary": "New to Handi Theory? Take 20% off your first WhatsApp order, up to ₹120.",
+    "code": "FIRSTHANDI",
+    "minOrder": 299,
+    "validity": "All days",
+    "terms": [
+      "Valid once per phone number",
+      "Not valid with other offers",
+      "Not valid on delivery apps"
+    ],
+    "image": {
+      "src": "/images/offer-first.webp",
+      "alt": "Spread of Indian dishes on a table",
+      "width": 1200,
+      "height": 900
+    },
+    "featured": true,
+    "sample": true
+  },
+  {
+    "slug": "weekday-lunch",
+    "highlight": "₹199 LUNCH",
+    "title": "Weekday rice-bowl lunch",
+    "summary": "Any rice bowl plus masala chaas for ₹199, Monday to Friday, 12 to 3 pm.",
+    "code": "LUNCH199",
+    "validity": "Mon–Fri, 12–3 pm",
+    "terms": [
+      "Delivery within 5 km",
+      "Bowl of your choice, chaas can be swapped for a soft drink"
+    ],
+    "image": {
+      "src": "/images/offer-lunch.webp",
+      "alt": "Rice bowl lunch with a drink",
+      "width": 1200,
+      "height": 900
+    },
+    "featured": true,
+    "sample": true
+  },
+  {
+    "slug": "family-dessert",
+    "highlight": "FREE DESSERT",
+    "title": "Family nights",
+    "summary": "Free kesar phirni for four with every family biryani handi on Friday to Sunday.",
+    "code": "HANDI4",
+    "minOrder": 1000,
+    "validity": "Fri–Sun, after 6 pm",
+    "terms": [
+      "With the family biryani handi only",
+      "While stocks last"
+    ],
+    "image": {
+      "src": "/images/offer-family.webp",
+      "alt": "Family sharing a meal",
+      "width": 1200,
+      "height": 900
+    },
+    "featured": true,
+    "sample": true
+  },
+  {
+    "slug": "office-bulk",
+    "highlight": "10% OFF",
+    "title": "Office and party orders",
+    "summary": "10% off on orders of 25 meals or more, with one day's notice.",
+    "validity": "Book 24 hours ahead",
+    "terms": [
+      "Minimum 25 meals",
+      "Delivery slot confirmed on call"
+    ],
+    "featured": false,
+    "sample": true
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "icon": "flame",
+    "title": "Cooked to order",
+    "detail": "Nothing reheated, ever"
+  },
+  {
+    "icon": "leaf",
+    "title": "Separate veg kitchen",
+    "detail": "Own handis and ladles"
+  },
+  {
+    "icon": "bike",
+    "title": "Own delivery riders",
+    "detail": "Within 5 km, 35–45 min"
+  },
+  {
+    "icon": "indian-rupee",
+    "title": "Pay on delivery",
+    "detail": "UPI or cash, no app fees"
+  },
+  {
+    "icon": "shield-check",
+    "title": "FSSAI licensed",
+    "detail": "Hygiene-rated kitchens"
+  }
+]

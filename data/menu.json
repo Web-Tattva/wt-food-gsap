@@ -1,0 +1,646 @@
+{
+  "categories": [
+    {
+      "slug": "biryani",
+      "name": "Dum biryani",
+      "description": "Rice and meat or veg layered in a handi, sealed with dough and cooked on dum for 90 minutes.",
+      "icon": "flame",
+      "image": {
+        "src": "/images/dish-chicken-biryani.webp",
+        "alt": "Chicken dum biryani in a handi",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    {
+      "slug": "handi-curries",
+      "name": "Handi curries",
+      "description": "Gravies simmered for hours in heavy-bottomed handis. Best with naan or jeera rice.",
+      "icon": "soup",
+      "image": {
+        "src": "/images/cat-curries.webp",
+        "alt": "Bowls of Indian curries on a table",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    {
+      "slug": "tandoor",
+      "name": "From the tandoor",
+      "description": "Marinated overnight, charred in a coal tandoor, served with mint chutney.",
+      "icon": "beef",
+      "image": {
+        "src": "/images/dish-paneer-tikka.webp",
+        "alt": "Paneer tikka skewers with onions",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    {
+      "slug": "rice-bowls",
+      "name": "Rice bowls",
+      "description": "A full meal in one bowl: a curry, rice and salad. Lunch, sorted.",
+      "icon": "salad",
+      "image": {
+        "src": "/images/dish-rajma-chawal.webp",
+        "alt": "Rajma chawal bowl",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    {
+      "slug": "breads",
+      "name": "Breads",
+      "description": "Naan and parathas slapped on the tandoor wall to order.",
+      "icon": "wheat",
+      "image": {
+        "src": "/images/dish-butter-naan.webp",
+        "alt": "Butter naan on a plate",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    {
+      "slug": "desserts",
+      "name": "Desserts",
+      "description": "Small-batch Indian sweets made in our kitchen every morning.",
+      "icon": "cake-slice",
+      "image": {
+        "src": "/images/dish-gulab-jamun.webp",
+        "alt": "Gulab jamun in a bowl",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    {
+      "slug": "drinks",
+      "name": "Drinks",
+      "description": "Lassi, chaas and coolers to calm the spice.",
+      "icon": "cup-soda",
+      "image": {
+        "src": "/images/dish-mango-lassi.webp",
+        "alt": "Glass of mango lassi",
+        "width": 1200,
+        "height": 900
+      }
+    }
+  ],
+  "tags": [
+    {
+      "id": "high-protein",
+      "label": "High protein"
+    },
+    {
+      "id": "under-250",
+      "label": "Under ₹250"
+    },
+    {
+      "id": "family-pack",
+      "label": "Family size"
+    },
+    {
+      "id": "light",
+      "label": "Light meal"
+    },
+    {
+      "id": "kid-friendly",
+      "label": "Kid friendly"
+    },
+    {
+      "id": "no-onion-garlic",
+      "label": "No onion, no garlic"
+    }
+  ],
+  "items": [
+    {
+      "slug": "chicken-dum-biryani",
+      "name": "Chicken dum biryani",
+      "description": "Hyderabadi-style, long-grain basmati, bone-in chicken, mirchi ka salan and raita.",
+      "details": "Chicken marinated overnight in yoghurt and our biryani masala, layered with saffron basmati, sealed with dough and cooked on dum for 90 minutes. Comes with mirchi ka salan, onion raita and a boiled egg.",
+      "category": "biryani",
+      "price": 349,
+      "diet": "non-veg",
+      "badges": [
+        "bestseller",
+        "spicy"
+      ],
+      "tags": [
+        "high-protein"
+      ],
+      "spice": 2,
+      "serves": 1,
+      "kcal": 780,
+      "image": {
+        "src": "/images/dish-chicken-biryani.webp",
+        "alt": "Chicken dum biryani served in a handi",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": true,
+      "available": true
+    },
+    {
+      "slug": "mutton-dum-biryani",
+      "name": "Mutton dum biryani",
+      "description": "Tender goat on the bone, slow-cooked under a dough seal. Our weekend sell-out.",
+      "details": "Goat shoulder on the bone, cooked with whole spices and fried onions under a dough seal for two hours. Limited batches daily.",
+      "category": "biryani",
+      "price": 449,
+      "diet": "non-veg",
+      "badges": [
+        "chef-special"
+      ],
+      "tags": [
+        "high-protein"
+      ],
+      "spice": 2,
+      "serves": 1,
+      "kcal": 860,
+      "image": {
+        "src": "/images/dish-mutton-biryani.webp",
+        "alt": "Mutton biryani on a plate",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": true,
+      "available": true
+    },
+    {
+      "slug": "veg-dum-biryani",
+      "name": "Veg dum biryani",
+      "description": "Seasonal vegetables, paneer and basmati with fried onions and mint.",
+      "category": "biryani",
+      "price": 279,
+      "diet": "veg",
+      "badges": [],
+      "tags": [
+        "light"
+      ],
+      "spice": 1,
+      "serves": 1,
+      "kcal": 640,
+      "image": {
+        "src": "/images/dish-veg-biryani.webp",
+        "alt": "Vegetable biryani with raita",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": true
+    },
+    {
+      "slug": "egg-biryani",
+      "name": "Egg biryani",
+      "description": "Masala-fried eggs on spiced dum rice. Comfort in a box.",
+      "category": "biryani",
+      "price": 249,
+      "diet": "egg",
+      "badges": [],
+      "tags": [
+        "under-250"
+      ],
+      "spice": 1,
+      "serves": 1,
+      "kcal": 690,
+      "image": {
+        "src": "/images/dish-egg-biryani.webp",
+        "alt": "Egg biryani with boiled eggs",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": true
+    },
+    {
+      "slug": "family-biryani-handi",
+      "name": "Family biryani handi",
+      "description": "Chicken dum biryani for four in a clay handi, with salan and raita.",
+      "category": "biryani",
+      "price": 1149,
+      "compareAtPrice": 1299,
+      "diet": "non-veg",
+      "badges": [
+        "bestseller"
+      ],
+      "tags": [
+        "family-pack",
+        "high-protein"
+      ],
+      "spice": 2,
+      "serves": 4,
+      "image": {
+        "src": "/images/dish-biryani-handi.webp",
+        "alt": "Large handi of biryani for sharing",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": true
+    },
+    {
+      "slug": "butter-chicken",
+      "name": "Butter chicken",
+      "description": "Tandoori chicken in a silky tomato, butter and fenugreek gravy.",
+      "details": "Boneless tandoori chicken finished in a slow-cooked tomato and cashew gravy with butter and kasuri methi. Mild and rich. Pair with garlic naan.",
+      "category": "handi-curries",
+      "price": 329,
+      "diet": "non-veg",
+      "badges": [
+        "bestseller"
+      ],
+      "tags": [
+        "high-protein",
+        "kid-friendly"
+      ],
+      "spice": 1,
+      "serves": 2,
+      "kcal": 620,
+      "image": {
+        "src": "/images/dish-butter-chicken.webp",
+        "alt": "Butter chicken in a bowl with cream",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": true,
+      "available": true
+    },
+    {
+      "slug": "paneer-butter-masala",
+      "name": "Paneer butter masala",
+      "description": "Soft paneer cubes in the same velvety makhani gravy.",
+      "details": "Fresh malai paneer in our makhani gravy. Ask for the Jain version (no onion, no garlic) in your order notes.",
+      "category": "handi-curries",
+      "price": 289,
+      "diet": "veg",
+      "badges": [
+        "bestseller",
+        "jain"
+      ],
+      "tags": [
+        "kid-friendly"
+      ],
+      "spice": 1,
+      "serves": 2,
+      "kcal": 580,
+      "image": {
+        "src": "/images/dish-paneer-butter-masala.webp",
+        "alt": "Paneer butter masala in a copper bowl",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": true,
+      "available": true
+    },
+    {
+      "slug": "dal-makhani",
+      "name": "Dal makhani",
+      "description": "Black lentils simmered overnight with butter and cream.",
+      "category": "handi-curries",
+      "price": 239,
+      "diet": "veg",
+      "badges": [
+        "jain"
+      ],
+      "tags": [
+        "under-250",
+        "light"
+      ],
+      "spice": 0,
+      "serves": 2,
+      "kcal": 450,
+      "image": {
+        "src": "/images/dish-dal-makhani.webp",
+        "alt": "Dal makhani in a bowl",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": true
+    },
+    {
+      "slug": "kadai-chicken",
+      "name": "Kadai chicken",
+      "description": "Chicken tossed with capsicum, onion and fresh-ground kadai masala.",
+      "category": "handi-curries",
+      "price": 319,
+      "diet": "non-veg",
+      "badges": [
+        "spicy"
+      ],
+      "tags": [
+        "high-protein"
+      ],
+      "spice": 3,
+      "serves": 2,
+      "kcal": 560,
+      "image": {
+        "src": "/images/dish-kadai-chicken.webp",
+        "alt": "Kadai chicken in an iron wok",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": true
+    },
+    {
+      "slug": "paneer-tikka",
+      "name": "Paneer tikka",
+      "description": "Chunky paneer, peppers and onion, charred in the tandoor.",
+      "category": "tandoor",
+      "price": 269,
+      "diet": "veg",
+      "badges": [
+        "bestseller"
+      ],
+      "tags": [
+        "high-protein"
+      ],
+      "spice": 1,
+      "serves": 2,
+      "kcal": 420,
+      "image": {
+        "src": "/images/dish-paneer-tikka.webp",
+        "alt": "Paneer tikka on skewers",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": true,
+      "available": true
+    },
+    {
+      "slug": "chicken-tikka",
+      "name": "Chicken tikka",
+      "description": "Boneless chicken in a smoky, tangy yoghurt marinade.",
+      "category": "tandoor",
+      "price": 299,
+      "diet": "non-veg",
+      "badges": [],
+      "tags": [
+        "high-protein",
+        "light"
+      ],
+      "spice": 2,
+      "serves": 2,
+      "kcal": 380,
+      "image": {
+        "src": "/images/dish-chicken-tikka.webp",
+        "alt": "Chicken tikka pieces with mint chutney",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": true
+    },
+    {
+      "slug": "tandoori-chicken",
+      "name": "Tandoori chicken (half)",
+      "description": "The classic: bone-in chicken, red marinade, lime and onion rings.",
+      "category": "tandoor",
+      "price": 319,
+      "diet": "non-veg",
+      "badges": [
+        "spicy"
+      ],
+      "tags": [
+        "high-protein"
+      ],
+      "spice": 2,
+      "serves": 2,
+      "kcal": 520,
+      "image": {
+        "src": "/images/dish-tandoori-chicken.webp",
+        "alt": "Tandoori chicken with lemon and onions",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": false
+    },
+    {
+      "slug": "rajma-chawal-bowl",
+      "name": "Rajma chawal bowl",
+      "description": "Punjabi rajma, jeera rice, salad and pickle. Our office-lunch favourite.",
+      "category": "rice-bowls",
+      "price": 199,
+      "diet": "veg",
+      "badges": [
+        "new"
+      ],
+      "tags": [
+        "under-250",
+        "light",
+        "no-onion-garlic"
+      ],
+      "spice": 1,
+      "serves": 1,
+      "kcal": 610,
+      "image": {
+        "src": "/images/dish-rajma-chawal.webp",
+        "alt": "Rajma chawal in a bowl",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": true,
+      "available": true
+    },
+    {
+      "slug": "butter-chicken-bowl",
+      "name": "Butter chicken rice bowl",
+      "description": "Butter chicken on jeera rice with kachumber salad.",
+      "category": "rice-bowls",
+      "price": 249,
+      "diet": "non-veg",
+      "badges": [],
+      "tags": [
+        "under-250",
+        "kid-friendly"
+      ],
+      "spice": 1,
+      "serves": 1,
+      "kcal": 690,
+      "image": {
+        "src": "/images/dish-butter-chicken-bowl.webp",
+        "alt": "Butter chicken rice bowl",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": true
+    },
+    {
+      "slug": "butter-naan",
+      "name": "Butter naan",
+      "description": "Soft leavened bread, brushed with butter.",
+      "category": "breads",
+      "price": 59,
+      "diet": "veg",
+      "badges": [],
+      "tags": [
+        "under-250",
+        "kid-friendly"
+      ],
+      "spice": 0,
+      "serves": 1,
+      "kcal": 260,
+      "image": {
+        "src": "/images/dish-butter-naan.webp",
+        "alt": "Butter naan on a plate",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": true
+    },
+    {
+      "slug": "garlic-naan",
+      "name": "Garlic naan",
+      "description": "Topped with garlic and coriander.",
+      "category": "breads",
+      "price": 69,
+      "diet": "veg",
+      "badges": [
+        "bestseller"
+      ],
+      "tags": [
+        "under-250"
+      ],
+      "spice": 0,
+      "serves": 1,
+      "kcal": 280,
+      "image": {
+        "src": "/images/dish-garlic-naan.webp",
+        "alt": "Garlic naan with coriander",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": true
+    },
+    {
+      "slug": "laccha-paratha",
+      "name": "Laccha paratha",
+      "description": "Flaky, layered whole-wheat paratha.",
+      "category": "breads",
+      "price": 65,
+      "diet": "veg",
+      "badges": [],
+      "tags": [
+        "under-250",
+        "no-onion-garlic"
+      ],
+      "spice": 0,
+      "serves": 1,
+      "kcal": 300,
+      "image": {
+        "src": "/images/dish-laccha-paratha.webp",
+        "alt": "Layered paratha",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": true
+    },
+    {
+      "slug": "gulab-jamun",
+      "name": "Gulab jamun (2 pcs)",
+      "description": "Warm khoya dumplings in cardamom syrup.",
+      "category": "desserts",
+      "price": 99,
+      "diet": "veg",
+      "badges": [
+        "bestseller"
+      ],
+      "tags": [
+        "under-250",
+        "kid-friendly",
+        "no-onion-garlic"
+      ],
+      "spice": 0,
+      "serves": 1,
+      "kcal": 330,
+      "image": {
+        "src": "/images/dish-gulab-jamun.webp",
+        "alt": "Gulab jamun in a bowl",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": true
+    },
+    {
+      "slug": "kesar-phirni",
+      "name": "Kesar phirni",
+      "description": "Ground-rice pudding with saffron and pistachio, set in a clay pot.",
+      "category": "desserts",
+      "price": 119,
+      "diet": "veg",
+      "badges": [
+        "new"
+      ],
+      "tags": [
+        "under-250",
+        "no-onion-garlic"
+      ],
+      "spice": 0,
+      "serves": 1,
+      "kcal": 280,
+      "image": {
+        "src": "/images/dish-phirni.webp",
+        "alt": "Phirni in a clay pot",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": true
+    },
+    {
+      "slug": "mango-lassi",
+      "name": "Mango lassi",
+      "description": "Thick yoghurt shake with Alphonso pulp.",
+      "category": "drinks",
+      "price": 109,
+      "diet": "veg",
+      "badges": [],
+      "tags": [
+        "under-250",
+        "kid-friendly",
+        "no-onion-garlic"
+      ],
+      "spice": 0,
+      "serves": 1,
+      "kcal": 240,
+      "image": {
+        "src": "/images/dish-mango-lassi.webp",
+        "alt": "Glass of mango lassi",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": true
+    },
+    {
+      "slug": "masala-chaas",
+      "name": "Masala chaas",
+      "description": "Spiced buttermilk with roasted cumin and mint.",
+      "category": "drinks",
+      "price": 69,
+      "diet": "veg",
+      "badges": [],
+      "tags": [
+        "under-250",
+        "light"
+      ],
+      "spice": 0,
+      "serves": 1,
+      "kcal": 90,
+      "image": {
+        "src": "/images/dish-masala-chaas.webp",
+        "alt": "Glass of masala buttermilk",
+        "width": 1200,
+        "height": 900
+      },
+      "featured": false,
+      "available": true
+    }
+  ]
+}

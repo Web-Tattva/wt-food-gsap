@@ -1,4 +1,4 @@
-import type { Day, Faq, Service, Site } from "@/lib/schema";
+import type { Day, Faq, Menu, Site } from "@/lib/schema";
 import { absoluteUrl } from "@/lib/site-utils";
 
 import { CATEGORY_SCHEMA_TYPES } from "./categories";
@@ -64,6 +64,9 @@ export function localBusinessJsonLd(site: Site, imageUrl: string): JsonLdObject 
       opens: h.opens,
       closes: h.closes,
     })),
+    ...(business.cuisines.length ? { servesCuisine: business.cuisines } : {}),
+    hasMenu: absoluteUrl(site, "/menu"),
+    acceptsReservations: absoluteUrl(site, "/reserve"),
     sameAs: site.social.map((s) => s.url),
   };
 }
@@ -93,15 +96,33 @@ export function breadcrumbJsonLd(site: Site, items: { name: string; path: string
   };
 }
 
-export function serviceJsonLd(site: Site, service: Service): JsonLdObject {
+/** schema.org Menu with sections and items (menu page). Prices are plain numbers in ordering.currency. */
+export function menuJsonLd(site: Site, menu: Menu, path: string): JsonLdObject {
   return {
     "@context": "https://schema.org",
-    "@type": "Service",
-    name: service.title,
-    description: service.summary,
-    url: absoluteUrl(site, `/services/${service.slug}`),
-    provider: { "@id": businessId(site) },
-    areaServed: { "@type": "City", name: site.contact.address.city },
+    "@type": "Menu",
+    name: site.business.name,
+    url: absoluteUrl(site, path),
+    inLanguage: site.locale,
+    hasMenuSection: menu.categories.map((category) => ({
+      "@type": "MenuSection",
+      name: category.name,
+      description: category.description,
+      hasMenuItem: menu.items
+        .filter((item) => item.category === category.slug)
+        .map((item) => ({
+          "@type": "MenuItem",
+          name: item.name,
+          description: item.description,
+          ...(item.diet === "veg" ? { suitableForDiet: "https://schema.org/VegetarianDiet" } : {}),
+          offers: {
+            "@type": "Offer",
+            price: item.price,
+            priceCurrency: site.ordering.currency,
+            availability: item.available ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+          },
+        })),
+    })),
   };
 }
 

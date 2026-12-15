@@ -17,11 +17,15 @@ import {
   faqsSchema,
   gallerySchema,
   legalSchema,
-  servicesSchema,
+  locationsSchema,
+  menuSchema,
+  offersSchema,
+  processSchema,
   siteSchema,
   statsSchema,
   teamSchema,
   testimonialsSchema,
+  trustBadgesSchema,
   type ImageData,
 } from "../src/lib/schema";
 import { fillTemplate } from "../src/lib/template";
@@ -53,12 +57,16 @@ function load<T extends z.ZodType>(file: string, schema: T): z.output<T> | undef
 
 const site = load("content/site.json", siteSchema);
 const legal = load("content/legal.json", legalSchema);
-const services = load("data/services.json", servicesSchema);
+const menu = load("data/menu.json", menuSchema);
+const offers = load("data/offers.json", offersSchema);
+const locations = load("data/locations.json", locationsSchema);
 const team = load("data/team.json", teamSchema);
 const testimonials = load("data/testimonials.json", testimonialsSchema);
 const faqs = load("data/faqs.json", faqsSchema);
 const gallery = load("data/gallery.json", gallerySchema);
 const stats = load("data/stats.json", statsSchema);
+const badges = load("data/trust-badges.json", trustBadgesSchema);
+const process_ = load("data/process.json", processSchema);
 
 function duplicates(values: string[]): string[] {
   return [...new Set(values.filter((v, i) => values.indexOf(v) !== i))];
@@ -71,28 +79,58 @@ function checkImage(file: string, image: ImageData | undefined) {
   }
 }
 
-if (site && legal && services && team && testimonials && faqs && gallery && stats) {
+if (site && legal && menu && offers && locations && team && testimonials && faqs && gallery && stats && badges && process_) {
   const live = !site.demoBadge.enabled;
 
   // Slugs and uniqueness
-  for (const slug of duplicates(services.map((s) => s.slug))) {
-    errors.push(`data/services.json: duplicate slug "${slug}"`);
+  const dupes: [string, string[]][] = [
+    ["data/menu.json categories", menu.categories.map((c) => c.slug)],
+    ["data/menu.json items", menu.items.map((i) => i.slug)],
+    ["data/menu.json tags", menu.tags.map((t) => t.id)],
+    ["data/offers.json", offers.map((o) => o.slug)],
+    ["data/locations.json", locations.map((l) => l.slug)],
+    ["content/legal.json", legal.pages.map((p) => p.slug)],
+    ["data/faqs.json (question)", faqs.map((f) => f.question)],
+  ];
+  for (const [file, values] of dupes) {
+    for (const d of duplicates(values)) errors.push(`${file}: duplicate "${d}"`);
   }
-  for (const slug of duplicates(legal.pages.map((p) => p.slug))) {
-    errors.push(`content/legal.json: duplicate slug "${slug}"`);
+
+  // Cross-references
+  const categorySlugs = new Set(menu.categories.map((c) => c.slug));
+  const tagIds = new Set(menu.tags.map((t) => t.id));
+  const itemSlugs = new Set(menu.items.map((i) => i.slug));
+  for (const item of menu.items) {
+    if (!categorySlugs.has(item.category)) errors.push(`data/menu.json (${item.slug}): unknown category "${item.category}"`);
+    for (const tag of item.tags) if (!tagIds.has(tag)) errors.push(`data/menu.json (${item.slug}): unknown tag "${tag}"`);
+    if (item.compareAtPrice !== undefined && item.compareAtPrice <= item.price) {
+      warnings.push(`data/menu.json (${item.slug}): compareAtPrice is not higher than price, so it is not shown`);
+    }
+    if (item.badges.includes("spicy") && item.spice === 0) warnings.push(`data/menu.json (${item.slug}): badge "spicy" with spice 0`);
   }
-  for (const src of duplicates(gallery.map((g) => g.src))) {
-    warnings.push(`data/gallery.json: image used twice "${src}"`);
+  for (const c of menu.categories) {
+    if (!menu.items.some((i) => i.category === c.slug)) warnings.push(`data/menu.json: category "${c.slug}" has no dishes`);
   }
-  for (const q of duplicates(faqs.map((f) => f.question))) {
-    errors.push(`data/faqs.json: duplicate question "${q}"`);
+  for (const slug of site.blocks.flyToCart.items) {
+    if (!itemSlugs.has(slug)) errors.push(`content/site.json blocks.flyToCart.items: unknown dish "${slug}"`);
   }
+  for (const t of testimonials) {
+    if (t.dish && !itemSlugs.has(t.dish)) errors.push(`data/testimonials.json (${t.name}): unknown dish "${t.dish}"`);
+  }
+  if (!menu.items.some((i) => i.featured)) warnings.push("data/menu.json: no dish is featured, the home page shows none");
+
+  // Ordering
+  const o = site.ordering;
+  if (new Set(o.modes).size !== o.modes.length) errors.push("content/site.json ordering.modes: duplicate mode");
+  if (o.freeDeliveryAbove !== undefined && o.freeDeliveryAbove < o.minOrder) {
+    warnings.push("content/site.json ordering: freeDeliveryAbove is below minOrder");
+  }
+  if (site.ui.reserve.minGuests > site.ui.reserve.maxGuests) errors.push("content/site.json ui.reserve: minGuests > maxGuests");
 
   // Internal links must point at real pages
   const enabledLegal = legal.pages.filter((p) => site.compliance.legalPages[p.key]);
   const knownRoutes = new Set<string>([
     ...STATIC_ROUTES,
-    ...services.map((s) => `/services/${s.slug}`),
     ...enabledLegal.map((p) => `/legal/${p.slug}`),
   ]);
   const normalize = (href: string) => {
@@ -107,8 +145,8 @@ if (site && legal && services && team && testimonials && faqs && gallery && stat
     ...(site.pages.home.hero.secondaryCta
       ? [["pages.home.hero.secondaryCta", site.pages.home.hero.secondaryCta.href] as const]
       : []),
-    ["pages.home.cta.primary", site.pages.home.cta.primary.href] as const,
-    ...(site.pages.home.cta.secondary ? [["pages.home.cta.secondary", site.pages.home.cta.secondary.href] as const] : []),
+    ["blocks.cta.primary", site.blocks.cta.primary.href] as const,
+    ...(site.blocks.cta.secondary ? [["blocks.cta.secondary", site.blocks.cta.secondary.href] as const] : []),
   ];
   for (const [where, href] of links) {
     if (href.startsWith("/") && !knownRoutes.has(normalize(href))) {
@@ -153,18 +191,29 @@ if (site && legal && services && team && testimonials && faqs && gallery && stat
   checkImage("content/site.json business.logo", site.business.logo);
   checkImage("content/site.json pages.home.hero.image", site.pages.home.hero.image);
   checkImage("content/site.json pages.about.story.image", site.pages.about.story.image);
-  services.forEach((s) => checkImage(`data/services.json (${s.slug})`, s.image));
+  checkImage("content/site.json pages.reserve.aside.image", site.pages.reserve.aside.image);
+  menu.categories.forEach((c) => checkImage(`data/menu.json category (${c.slug})`, c.image));
+  menu.items.forEach((i) => checkImage(`data/menu.json (${i.slug})`, i.image));
+  offers.forEach((x) => checkImage(`data/offers.json (${x.slug})`, x.image));
+  locations.forEach((l) => checkImage(`data/locations.json (${l.slug})`, l.image));
   team.forEach((t) => checkImage(`data/team.json (${t.name})`, t.image));
-  gallery.forEach((g) => checkImage("data/gallery.json", g));
+  gallery.forEach((g, i) => checkImage(`data/gallery.json [${i}]`, g));
 
   // Opening hours sanity (closing after midnight, e.g. 18:00-02:00, is allowed but flagged)
-  site.contact.hours.forEach((h, i) => {
-    if (h.opens === h.closes) {
-      errors.push(`content/site.json contact.hours[${i}]: opens and closes are both ${h.opens}`);
-    } else if (h.opens > h.closes) {
-      warnings.push(`content/site.json contact.hours[${i}]: closes (${h.closes}) before opens (${h.opens}); treated as closing after midnight.`);
-    }
-  });
+  const hourSets = [
+    ["content/site.json contact.hours", site.contact.hours] as const,
+    ...locations.map((l) => [`data/locations.json (${l.slug}).hours`, l.hours] as const),
+  ];
+  for (const [where, hours] of hourSets) {
+    hours.forEach((h, i) => {
+      if (h.opens === h.closes) errors.push(`${where}[${i}]: opens and closes are both ${h.opens}`);
+    });
+  }
+  try {
+    new Intl.DateTimeFormat("en", { timeZone: site.contact.timezone });
+  } catch {
+    errors.push(`content/site.json contact.timezone: "${site.contact.timezone}" is not an IANA time zone (e.g. Asia/Kolkata)`);
+  }
 
   // SEO length hints (warnings only)
   const seoPages = [
@@ -183,11 +232,13 @@ if (site && legal && services && team && testimonials && faqs && gallery && stat
     ...testimonials.filter((t) => t.sample).map((t) => `testimonial "${t.name}"`),
     ...team.filter((t) => t.sample).map((t) => `team member "${t.name}"`),
     ...stats.filter((s) => s.sample).map((s) => `stat "${s.label}"`),
+    ...offers.filter((p) => p.sample).map((p) => `offer "${p.title}"`),
   ];
   const placeholders = [
     site.url.includes("example.com") && "url uses example.com",
     site.contact.email.endsWith("@example.com") && "contact.email uses example.com",
     site.contact.phone.includes("98765 43210") && "contact.phone is the sample number",
+    JSON.stringify(site).includes("919876543210") && "a link still uses the sample number (tel:/WhatsApp)",
   ].filter(Boolean) as string[];
 
   if (live) {

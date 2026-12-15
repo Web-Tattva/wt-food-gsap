@@ -1,6 +1,22 @@
 [
-  { "value": "10+", "label": "Years of experience", "sample": true },
-  { "value": "2,500+", "label": "Happy customers", "sample": true },
-  { "value": "4.8/5", "label": "Average rating", "sample": true },
-  { "value": "7 days", "label": "Booking window", "sample": true }
+  {
+    "value": "90 min",
+    "label": "Every biryani on dum",
+    "sample": true
+  },
+  {
+    "value": "1,20,000+",
+    "label": "Handis delivered",
+    "sample": true
+  },
+  {
+    "value": "4.6/5",
+    "label": "Average rating",
+    "sample": true
+  },
+  {
+    "value": "38 min",
+    "label": "Average delivery time",
+    "sample": true
+  }
 ]

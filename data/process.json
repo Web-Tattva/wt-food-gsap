@@ -1,0 +1,22 @@
+[
+  {
+    "icon": "utensils",
+    "title": "Pick your dishes",
+    "description": "Browse the menu and add dishes to your cart. Filter veg, non-veg and spice."
+  },
+  {
+    "icon": "bike",
+    "title": "Delivery or pickup",
+    "description": "Choose delivery to your door or pickup from Koramangala in 20 minutes."
+  },
+  {
+    "icon": "message",
+    "title": "Send on WhatsApp",
+    "description": "Your cart becomes a WhatsApp message. We confirm with a delivery time."
+  },
+  {
+    "icon": "smile",
+    "title": "Pay when it arrives",
+    "description": "Pay by UPI or cash on delivery. No app, no sign-up, no card details."
+  }
+]

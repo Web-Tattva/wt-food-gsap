@@ -1,5 +1,20 @@
 [
-  { "name": "Asha Patil", "role": "Founder", "bio": "Started the business in 2015 and still leads every new project.", "sample": true },
-  { "name": "Rahul Deshmukh", "role": "Operations lead", "bio": "Makes sure every visit happens on time and to standard.", "sample": true },
-  { "name": "Neha Kulkarni", "role": "Customer care", "bio": "Your first point of contact for bookings and questions.", "sample": true }
+  {
+    "name": "Farhan Q.",
+    "role": "Co-founder & head chef",
+    "bio": "Grew up cooking dum biryani in his grandmother's Hyderabad kitchen.",
+    "sample": true
+  },
+  {
+    "name": "Divya N.",
+    "role": "Co-founder & operations",
+    "bio": "Runs the delivery riders and makes sure every curry arrives hot.",
+    "sample": true
+  },
+  {
+    "name": "Sunil K.",
+    "role": "Tandoor master",
+    "bio": "Twenty years at the tandoor, from Amritsar to Bengaluru.",
+    "sample": true
+  }
 ]

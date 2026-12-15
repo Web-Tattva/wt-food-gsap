@@ -1,8 +1,44 @@
 [
-  { "src": "/images/placeholder-gallery-1.webp", "alt": "Sample photo 1", "width": 1200, "height": 900, "caption": "Recent project" },
-  { "src": "/images/placeholder-gallery-2.webp", "alt": "Sample photo 2", "width": 1200, "height": 900, "caption": "Our workspace" },
-  { "src": "/images/placeholder-gallery-3.webp", "alt": "Sample photo 3", "width": 1200, "height": 900, "caption": "Team at work" },
-  { "src": "/images/placeholder-gallery-4.webp", "alt": "Sample photo 4", "width": 1200, "height": 900, "caption": "Before and after" },
-  { "src": "/images/placeholder-gallery-5.webp", "alt": "Sample photo 5", "width": 1200, "height": 900, "caption": "Happy customer" },
-  { "src": "/images/placeholder-gallery-6.webp", "alt": "Sample photo 6", "width": 1200, "height": 900, "caption": "Quality check" }
+  {
+    "src": "/images/gallery-1.webp",
+    "alt": "Biryani being served from a large pot",
+    "width": 1200,
+    "height": 900,
+    "caption": "Opening the dum seal"
+  },
+  {
+    "src": "/images/gallery-2.webp",
+    "alt": "Naan baking inside a tandoor",
+    "width": 1200,
+    "height": 900,
+    "caption": "Naan off the tandoor wall"
+  },
+  {
+    "src": "/images/gallery-3.webp",
+    "alt": "Bowls of curry and rice on a table",
+    "width": 1200,
+    "height": 900,
+    "caption": "A Sunday spread"
+  },
+  {
+    "src": "/images/gallery-4.webp",
+    "alt": "Whole spices in small bowls",
+    "width": 1200,
+    "height": 900,
+    "caption": "Whole spices, ground daily"
+  },
+  {
+    "src": "/images/gallery-5.webp",
+    "alt": "Skewers of tikka over coals",
+    "width": 1200,
+    "height": 900,
+    "caption": "Tikka on the coals"
+  },
+  {
+    "src": "/images/gallery-6.webp",
+    "alt": "Indian sweets on a plate",
+    "width": 1200,
+    "height": 900,
+    "caption": "Made every morning"
+  }
 ]

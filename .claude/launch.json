@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "static-preview", "runtimeExecutable": "pnpm", "runtimeArgs": ["exec", "serve", "out", "-l", "4173"], "port": 4173 }
+  ]
+}

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 import { JsonLd } from "@/components/features/json-ld";
-import { Section } from "@/components/primitives";
-import { GalleryGrid } from "@/components/sections/gallery-grid";
+import { GallerySection } from "@/components/sections/gallery-section";
 import { PageHeader } from "@/components/sections/page-header";
+import { SectionList, sharedSections } from "@/components/sections/registry";
 import { getGallery, getSite } from "@/lib/data";
 import { breadcrumbJsonLd } from "@/lib/seo/json-ld";
 import { pageMetadata } from "@/lib/seo/metadata";
@@ -17,7 +17,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function GalleryPage() {
-  const [site, gallery] = await Promise.all([getSite(), getGallery()]);
+  const [site, gallery, shared] = await Promise.all([getSite(), getGallery(), sharedSections()]);
   const { ui } = site;
   const page = site.pages.gallery;
   const crumbs = [
@@ -28,9 +28,13 @@ export default async function GalleryPage() {
   return (
     <>
       <PageHeader {...page.header} breadcrumbs={crumbs} breadcrumbLabel={ui.breadcrumb} />
-      <Section>
-        <GalleryGrid items={gallery} closeLabel={ui.close} />
-      </Section>
+      <SectionList
+        order={page.sections}
+        sections={{
+          ...shared,
+          galleryGrid: (ctx) => <GallerySection {...ctx} items={gallery} closeLabel={ui.close} />,
+        }}
+      />
       <JsonLd data={breadcrumbJsonLd(site, crumbs)} />
     </>
   );

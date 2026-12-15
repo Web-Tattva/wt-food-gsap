@@ -1,7 +1,26 @@
 [
-  { "question": "Which areas do you serve?", "answer": "We serve all of Pune and nearby areas. Message us your location and we will confirm availability." },
-  { "question": "How do I book?", "answer": "Call us, send a WhatsApp message or use the contact form. We will confirm a time slot that suits you." },
-  { "question": "How much does it cost?", "answer": "Prices depend on the service. You always get a clear quote before any work starts, with no hidden charges." },
-  { "question": "Which payment methods do you accept?", "answer": "We accept UPI, cards, bank transfer and cash." },
-  { "question": "Can I reschedule?", "answer": "Yes. Let us know at least a few hours in advance and we will find a new slot." }
+  {
+    "question": "How do I pay?",
+    "answer": "There is no online payment on this site. When we confirm your order on WhatsApp you can pay by UPI on delivery or pickup, or in cash."
+  },
+  {
+    "question": "Which areas do you deliver to?",
+    "answer": "Within about 5 km of our Koramangala and HSR Layout kitchens: Koramangala, Ejipura, Madiwala, BTM Layout, HSR Layout, Bellandur, Agara and Harlur. Further away, order through Swiggy or Zomato."
+  },
+  {
+    "question": "Is the veg food cooked separately?",
+    "answer": "Yes. Veg dishes are cooked on a separate line with their own handis and ladles. Ask for the Jain version of dishes marked \"Jain option\" in your order notes."
+  },
+  {
+    "question": "What is the minimum order?",
+    "answer": "₹199 for delivery, with a ₹39 delivery fee. Delivery is free above ₹499. Pickup has no minimum."
+  },
+  {
+    "question": "Can you cater office lunches or parties?",
+    "answer": "Yes, from 25 meals upwards with a day's notice, and 10% off. Send us a message on the contact page or WhatsApp."
+  },
+  {
+    "question": "How spicy is the food?",
+    "answer": "Each dish shows a spice level from 0 to 3. Add \"less spicy\" in your order notes and we adjust where we can."
+  }
 ]

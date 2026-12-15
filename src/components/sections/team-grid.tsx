@@ -5,8 +5,8 @@ import type { TeamMember } from "@/lib/schema";
 export function TeamGrid({ team, sampleLabel }: { team: TeamMember[]; sampleLabel: string }) {
   return (
     <Grid cols={3}>
-      {team.map((member, i) => (
-        <Reveal key={member.name} delay={i * 0.06} className="h-full">
+      {team.map((member) => (
+        <Reveal key={member.name} className="h-full">
           <Card className="h-full items-center gap-3 p-6 text-center">
             {member.image ? (
               <Image image={member.image} sizes="96px" className="size-24 rounded-full object-cover" />

@@ -2,85 +2,178 @@
   "url": "https://example.com",
   "locale": "en-IN",
   "business": {
-    "name": "Sample Business",
-    "legalName": "Sample Business Private Limited",
-    "tagline": "Reliable local service, done right.",
-    "description": "Sample Business is a trusted local service provider in Pune. We help families and businesses with friendly, on-time and fairly priced service.",
-    "category": "general",
-    "foundedYear": 2015,
+    "name": "Handi Theory",
+    "legalName": "Handi Theory Foods (Sample)",
+    "tagline": "Slow-cooked handi curries and dum biryani, delivered hot across south Bengaluru.",
+    "description": "Handi Theory is a fictional demo cloud kitchen in Bengaluru: dum biryani, handi curries, tandoor starters and rice bowls cooked to order in Koramangala and HSR Layout, delivered hot or ready for pickup.",
+    "category": "restaurant",
+    "cuisines": [
+      "North Indian",
+      "Hyderabadi",
+      "Biryani",
+      "Mughlai"
+    ],
+    "foundedYear": 2021,
     "priceRange": "₹₹"
   },
   "contact": {
     "phone": "+91 98765 43210",
     "whatsapp": "919876543210",
-    "whatsappMessage": "Hi {name}, I found you on your website and would like to know more.",
-    "email": "hello@example.com",
+    "whatsappMessage": "Hi {name}, I'd like to know today's specials.",
+    "email": "orders@example.com",
     "address": {
-      "street": "Office 101, Sample Plaza, FC Road",
-      "locality": "Shivajinagar",
-      "city": "Pune",
-      "region": "Maharashtra",
-      "postalCode": "411005",
+      "street": "No. 14, 5th Cross, 1st Block",
+      "locality": "Koramangala",
+      "city": "Bengaluru",
+      "region": "Karnataka",
+      "postalCode": "560034",
       "country": "India",
       "countryCode": "IN"
     },
     "geo": {
-      "lat": 18.5308,
-      "lng": 73.8475
+      "lat": 12.9352,
+      "lng": 77.6245
     },
+    "timezone": "Asia/Kolkata",
     "hours": [
-      { "days": ["Mo", "Tu", "We", "Th", "Fr"], "opens": "09:30", "closes": "19:00" },
-      { "days": ["Sa"], "opens": "10:00", "closes": "16:00" }
+      {
+        "days": [
+          "Mo",
+          "Tu",
+          "We",
+          "Th",
+          "Fr"
+        ],
+        "opens": "11:30",
+        "closes": "23:30"
+      },
+      {
+        "days": [
+          "Sa",
+          "Su"
+        ],
+        "opens": "11:00",
+        "closes": "00:30"
+      }
     ],
-    "hoursNote": "Closed on Sundays and public holidays."
+    "hoursNote": "Last orders 30 minutes before closing. Open on all public holidays."
   },
   "social": [
-    { "platform": "facebook", "url": "https://www.facebook.com/", "label": "Facebook" },
-    { "platform": "instagram", "url": "https://www.instagram.com/", "label": "Instagram" },
-    { "platform": "youtube", "url": "https://www.youtube.com/", "label": "YouTube" },
-    { "platform": "linkedin", "url": "https://www.linkedin.com/", "label": "LinkedIn" }
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/",
+      "label": "Instagram"
+    },
+    {
+      "platform": "facebook",
+      "url": "https://www.facebook.com/",
+      "label": "Facebook"
+    },
+    {
+      "platform": "google",
+      "url": "https://www.google.com/maps",
+      "label": "Google reviews"
+    }
   ],
-  "youtube": {
-    "channelUrl": "https://www.youtube.com/",
-    "featuredVideoId": "aqz-KE-bpKQ",
-    "featuredVideoTitle": "A short look at how we work"
-  },
   "nav": {
     "main": [
-      { "label": "Home", "href": "/" },
-      { "label": "About", "href": "/about" },
-      { "label": "Services", "href": "/services" },
-      { "label": "Gallery", "href": "/gallery" },
-      { "label": "FAQ", "href": "/faq" },
-      { "label": "Contact", "href": "/contact" }
+      {
+        "label": "Menu",
+        "href": "/menu"
+      },
+      {
+        "label": "Offers",
+        "href": "/offers"
+      },
+      {
+        "label": "Reserve",
+        "href": "/reserve"
+      },
+      {
+        "label": "Our story",
+        "href": "/about"
+      },
+      {
+        "label": "Gallery",
+        "href": "/gallery"
+      },
+      {
+        "label": "Locations",
+        "href": "/locations"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
     ],
-    "cta": { "label": "Book a visit", "href": "/contact" }
+    "cta": {
+      "label": "Order now",
+      "href": "/menu"
+    }
   },
   "footer": {
-    "about": "Friendly, reliable local service in Pune since 2015. Call or WhatsApp us any working day.",
+    "about": "A delivery-first kitchen cooking dum biryani and handi curries in small batches since 2021. Order on WhatsApp, pick up, or find us on your favourite delivery app.",
     "columns": [
       {
-        "title": "Explore",
+        "title": "Order",
         "links": [
-          { "label": "About us", "href": "/about" },
-          { "label": "Services", "href": "/services" },
-          { "label": "Gallery", "href": "/gallery" },
-          { "label": "FAQ", "href": "/faq" },
-          { "label": "Contact", "href": "/contact" }
+          {
+            "label": "Full menu",
+            "href": "/menu"
+          },
+          {
+            "label": "Today's offers",
+            "href": "/offers"
+          },
+          {
+            "label": "Reserve a table",
+            "href": "/reserve"
+          },
+          {
+            "label": "Printable QR menu",
+            "href": "/qr-menu"
+          }
+        ]
+      },
+      {
+        "title": "Kitchen",
+        "links": [
+          {
+            "label": "Our story",
+            "href": "/about"
+          },
+          {
+            "label": "Gallery",
+            "href": "/gallery"
+          },
+          {
+            "label": "Locations & hours",
+            "href": "/locations"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          }
         ]
       }
     ],
-    "copyright": "© {year} {name}. All rights reserved."
+    "copyright": "© {year} {name}. Demo business, all details are fictional."
   },
   "seo": {
-    "titleTemplate": "%s | Sample Business",
-    "defaultTitle": "Sample Business | Reliable local service in Pune",
-    "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit.",
-    "keywords": ["local service Pune", "Sample Business", "Pune"],
+    "titleTemplate": "%s | Handi Theory",
+    "defaultTitle": "Handi Theory | Biryani & handi curries in Bengaluru",
+    "description": "Cloud kitchen in Koramangala and HSR Layout, Bengaluru. Dum biryani, handi curries, tandoor starters and rice bowls. Order on WhatsApp or pick up.",
+    "keywords": [
+      "cloud kitchen Bengaluru",
+      "biryani delivery Koramangala",
+      "butter chicken HSR Layout",
+      "North Indian food delivery Bengaluru",
+      "dum biryani Bengaluru"
+    ],
     "noindex": true
   },
   "compliance": {
-    "cookieNotice": true,
+    "cookieNotice": false,
     "legalPages": {
       "privacy": true,
       "terms": true,
@@ -88,17 +181,44 @@
       "shipping": false
     },
     "legalLastUpdated": "2026-12-01",
-    "jurisdiction": "Pune, Maharashtra"
+    "jurisdiction": "Bengaluru, Karnataka",
+    "fssai": "11221999000123"
   },
   "features": {
     "lite": false,
-    "smoothScroll": false,
-    "whatsappButton": true,
-    "mobileCallBar": true,
-    "themeToggle": true
+    "smoothScroll": true,
+    "whatsappButton": false,
+    "cart": true,
+    "closedBanner": true,
+    "themeToggle": false
   },
   "theme": {
-    "defaultMode": "light"
+    "defaultMode": "light",
+    "colorPreset": "saffron"
+  },
+  "ordering": {
+    "currency": "INR",
+    "locale": "en-IN",
+    "modes": [
+      "delivery",
+      "pickup"
+    ],
+    "minOrder": 199,
+    "deliveryFee": 39,
+    "freeDeliveryAbove": 499,
+    "packagingFee": 15,
+    "deliveryTime": "35–45 min",
+    "pickupTime": "20 min",
+    "platforms": [
+      {
+        "label": "Order on Swiggy",
+        "url": "https://www.swiggy.com/"
+      },
+      {
+        "label": "Order on Zomato",
+        "url": "https://www.zomato.com/"
+      }
+    ]
   },
   "demoBadge": {
     "enabled": true,
@@ -108,147 +228,314 @@
   "forms": {
     "endpoint": ""
   },
+  "blocks": {
+    "trustBadges": {
+      "title": "Why Bengaluru orders from us"
+    },
+    "featuredDishes": {
+      "eyebrow": "Most ordered",
+      "title": "Dishes people come back for",
+      "subtitle": "Cooked to order in small handis. Tap a dish for details, or add it straight to your cart."
+    },
+    "flyToCart": {
+      "eyebrow": "The Sunday combo",
+      "title": "Scroll to build a feast for four",
+      "subtitle": "Biryani, a curry, bread and dessert land in your cart as you scroll. Like it? Add the whole combo in one tap.",
+      "items": [
+        "chicken-dum-biryani",
+        "paneer-butter-masala",
+        "butter-naan",
+        "gulab-jamun"
+      ],
+      "cartTitle": "Your combo",
+      "addAll": "Add combo to cart"
+    },
+    "menuCategories": {
+      "eyebrow": "The menu",
+      "title": "Seven kitchens, one handi",
+      "subtitle": "From slow-cooked dum biryani to coal-fired tandoor. Scroll through the menu, then jump straight to what you are craving.",
+      "dishCount": "{count} dishes",
+      "cta": "See dishes"
+    },
+    "offers": {
+      "eyebrow": "Offers",
+      "title": "Deals running this week",
+      "subtitle": "Mention the code in your WhatsApp order. One offer per order."
+    },
+    "orderOnline": {
+      "title": "Prefer your usual delivery app?",
+      "subtitle": "Same kitchen, same handis. Ordering on WhatsApp or pickup skips the app fees."
+    },
+    "process": {
+      "eyebrow": "How ordering works",
+      "title": "From cart to doorstep in four steps",
+      "subtitle": "No app, no sign-up, no online payment."
+    },
+    "stats": {
+      "title": "Handi Theory in numbers"
+    },
+    "reviews": {
+      "eyebrow": "Reviews",
+      "title": "What regulars say"
+    },
+    "gallery": {
+      "eyebrow": "From the kitchen",
+      "title": "Fresh out of the handi"
+    },
+    "locations": {
+      "eyebrow": "Locations & hours",
+      "title": "Two kitchens, south Bengaluru covered",
+      "subtitle": "Delivery from both kitchens. Pickup and our chef's table at Koramangala."
+    },
+    "faq": {
+      "title": "Questions before you order"
+    },
+    "team": {
+      "eyebrow": "The kitchen",
+      "title": "The people behind the handi"
+    },
+    "cta": {
+      "title": "Hungry? Your handi is 40 minutes away.",
+      "subtitle": "Build your cart, send it on WhatsApp, and pay on delivery by UPI or cash.",
+      "primary": {
+        "label": "Order now",
+        "href": "/menu"
+      },
+      "secondary": {
+        "label": "Reserve the chef's table",
+        "href": "/reserve"
+      }
+    }
+  },
   "pages": {
     "home": {
       "seo": {
-        "title": "Reliable local service in Pune",
-        "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit."
+        "title": "Biryani & handi curries delivered in Bengaluru",
+        "description": "Dum biryani, butter chicken, paneer and tandoor starters from a Koramangala cloud kitchen. Order on WhatsApp, pay on delivery, or pick up in 20 minutes."
       },
+      "sections": [
+        "hero",
+        "trustBadges",
+        "featuredDishes",
+        "flyToCart",
+        "menuCategories",
+        "offers",
+        "process",
+        "reviews",
+        "locations",
+        "gallery",
+        "faq",
+        "orderOnline",
+        "cta"
+      ],
       "hero": {
-        "eyebrow": "Serving Pune since 2015",
-        "title": "Reliable local service, done right the first time",
-        "subtitle": "Friendly experts, honest prices and on-time visits. Tell us what you need and we will take it from there.",
-        "primaryCta": { "label": "Book a visit", "href": "/contact" },
-        "secondaryCta": { "label": "Our services", "href": "/services" },
-        "highlights": ["Same-week appointments", "Transparent pricing", "Trained, verified staff"],
+        "eyebrow": "Cloud kitchen · Koramangala & HSR Layout",
+        "title": "Slow-cooked in a handi. At your door in 40 minutes.",
+        "subtitle": "Dum biryani sealed with dough, curries simmered for hours, naan straight off the tandoor. Order on WhatsApp and pay on delivery.",
+        "primaryCta": {
+          "label": "See the menu",
+          "href": "/menu"
+        },
+        "secondaryCta": {
+          "label": "Today's offers",
+          "href": "/offers"
+        },
+        "highlights": [
+          "Free delivery above ₹499",
+          "Pickup in 20 min",
+          "Pay by UPI or cash"
+        ],
         "image": {
-          "src": "/images/placeholder-hero.webp",
-          "alt": "Illustration of our team at work",
+          "src": "/images/hero-biryani.webp",
+          "alt": "Chicken dum biryani served in a copper handi with raita",
+          "width": 1200,
+          "height": 1200
+        },
+        "imageTag": "Bestseller · Chicken dum biryani",
+        "showPlatforms": true
+      }
+    },
+    "menu": {
+      "seo": {
+        "title": "Menu",
+        "description": "Full menu: dum biryani, handi curries, tandoor starters, rice bowls, breads, desserts and drinks. Veg and non-veg marked. Order on WhatsApp."
+      },
+      "header": {
+        "title": "Our menu",
+        "subtitle": "Filter by veg or non-veg, search a dish, and tap any dish for details. Everything is cooked to order."
+      },
+      "sections": [
+        "menuBrowser",
+        "orderOnline"
+      ]
+    },
+    "reserve": {
+      "seo": {
+        "title": "Reserve the chef's table",
+        "description": "Book one of the six seats at our Koramangala tasting counter: a seven-course handi tasting menu, Thursday to Sunday evenings."
+      },
+      "header": {
+        "title": "Reserve the chef's table",
+        "subtitle": "Our Koramangala kitchen has a six-seat tasting counter. Book a slot and we confirm on WhatsApp within the hour."
+      },
+      "sections": [
+        "reserveForm",
+        "faq"
+      ],
+      "form": {
+        "title": "Book your seats",
+        "subtitle": "No payment now. We hold your table for 15 minutes past the slot."
+      },
+      "aside": {
+        "title": "What to expect",
+        "points": [
+          "Seven small courses from the handi and the tandoor",
+          "Veg, non-veg and Jain menus: tell us when you book",
+          "₹1,499 per person, paid at the counter",
+          "Groups of 7–20? We can close the counter for a private dinner"
+        ],
+        "image": {
+          "src": "/images/kitchen-counter.webp",
+          "alt": "Chef plating food at an open kitchen counter",
           "width": 1200,
           "height": 900
         }
-      },
-      "services": {
-        "eyebrow": "What we do",
-        "title": "Services built around you",
-        "subtitle": "Pick a service to see what is included, or message us for something custom."
-      },
-      "stats": {
-        "title": "Trusted by our neighbours"
-      },
-      "testimonials": {
-        "eyebrow": "Reviews",
-        "title": "What our customers say"
-      },
-      "video": {
-        "eyebrow": "Watch",
-        "title": "See how we work",
-        "subtitle": "A two-minute look behind the scenes."
-      },
-      "faq": {
-        "eyebrow": "FAQ",
-        "title": "Questions, answered"
-      },
-      "cta": {
-        "title": "Ready when you are",
-        "subtitle": "Call, WhatsApp or send a message. We usually reply within an hour on working days.",
-        "primary": { "label": "Contact us", "href": "/contact" },
-        "secondary": { "label": "View services", "href": "/services" }
       }
+    },
+    "offers": {
+      "seo": {
+        "title": "Offers",
+        "description": "Current Handi Theory offers: first-order discount, weekday lunch combos and free dessert on family orders."
+      },
+      "header": {
+        "title": "Offers & combos",
+        "subtitle": "Mention the code in your WhatsApp order and we apply it before we confirm."
+      },
+      "sections": [
+        "offerList",
+        "orderOnline"
+      ]
     },
     "about": {
       "seo": {
-        "title": "About us",
-        "description": "Meet the team behind Sample Business and learn how we work."
+        "title": "Our story",
+        "description": "How two friends turned a Koramangala apartment kitchen into a cloud kitchen for slow-cooked handi food."
       },
       "header": {
-        "title": "About Sample Business",
-        "subtitle": "A small, local team that cares about doing the job properly."
-      },
-      "story": {
         "title": "Our story",
+        "subtitle": "A delivery kitchen that refuses to rush the handi."
+      },
+      "sections": [
+        "story",
+        "values",
+        "stats",
+        "team",
+        "cta"
+      ],
+      "story": {
+        "title": "It started with one handi and a pressure cooker we refused to use",
         "paragraphs": [
-          "We started in 2015 with one simple promise: turn up on time, explain things clearly and charge a fair price.",
-          "Today our team serves hundreds of homes and businesses across Pune, and most of our new customers come from word of mouth."
+          "Handi Theory began in 2021 in a two-bedroom flat in Koramangala, cooking dum biryani for friends who had moved to Bengaluru and missed home food. The rule from day one: nothing goes into a pressure cooker. Rice and meat cook together under a dough seal, curries simmer for hours.",
+          "Today we cook from two delivery kitchens in Koramangala and HSR Layout, still in small handis, still to order. We deliver ourselves within 5 km, and you can find us on the delivery apps for the rest of south Bengaluru.",
+          "This is a fictional demo business. The story shows the kind of copy a real kitchen would put here."
         ],
         "image": {
-          "src": "/images/placeholder-about.webp",
-          "alt": "Our team in the office",
+          "src": "/images/story-kitchen.webp",
+          "alt": "Spices being added to a large pot in a commercial kitchen",
           "width": 1200,
           "height": 900
         }
       },
       "values": {
-        "eyebrow": "How we work",
-        "title": "What you can expect",
+        "eyebrow": "What we stand for",
+        "title": "Three promises on every order",
         "items": [
-          { "icon": "clock", "title": "On time", "description": "We confirm a time slot and keep it." },
-          { "icon": "shield-check", "title": "Honest pricing", "description": "Clear quotes before any work starts." },
-          { "icon": "smile", "title": "Friendly team", "description": "Trained, verified and polite staff." }
+          {
+            "icon": "flame",
+            "title": "Slow, not fast",
+            "description": "Dum biryani takes 90 minutes. We start batches through the day so yours is never reheated."
+          },
+          {
+            "icon": "leaf",
+            "title": "Separate veg kitchen",
+            "description": "Veg dishes are cooked on a separate line with separate handis and ladles."
+          },
+          {
+            "icon": "shopping-bag",
+            "title": "Leak-proof packing",
+            "description": "Sealed containers and a 5 km delivery radius, so curries arrive hot and in the box."
+          }
         ]
-      },
-      "team": {
-        "eyebrow": "Team",
-        "title": "The people you will meet"
-      },
-      "stats": {
-        "title": "In numbers"
-      }
-    },
-    "services": {
-      "seo": {
-        "title": "Services",
-        "description": "Explore the services offered by Sample Business in Pune."
-      },
-      "header": {
-        "title": "Our services",
-        "subtitle": "Everything we offer, with clear pricing and no surprises."
-      },
-      "detail": {
-        "featuresTitle": "What is included",
-        "ctaTitle": "Interested in this service?",
-        "ctaSubtitle": "Call or WhatsApp us and we will help you book a convenient slot."
       }
     },
     "gallery": {
       "seo": {
         "title": "Gallery",
-        "description": "Photos of our recent work and our workplace."
+        "description": "Photos of our biryani, curries, tandoor and kitchen in Bengaluru."
       },
       "header": {
         "title": "Gallery",
-        "subtitle": "A look at our recent work."
-      }
+        "subtitle": "What comes out of our handis and tandoor every day."
+      },
+      "sections": [
+        "galleryGrid",
+        "cta"
+      ]
     },
-    "faq": {
+    "locations": {
       "seo": {
-        "title": "Frequently asked questions",
-        "description": "Answers to common questions about our services, pricing and bookings."
+        "title": "Locations & hours",
+        "description": "Handi Theory kitchens in Koramangala and HSR Layout, Bengaluru: delivery areas, pickup and opening hours."
       },
       "header": {
-        "title": "Frequently asked questions",
-        "subtitle": "Cannot find your answer? Call or WhatsApp us."
-      }
+        "title": "Locations & hours",
+        "subtitle": "Delivery from two kitchens in south Bengaluru. Pickup and the chef's table at Koramangala."
+      },
+      "sections": [
+        "locationList",
+        "faq"
+      ]
     },
     "contact": {
       "seo": {
-        "title": "Contact us",
-        "description": "Call, WhatsApp, email or visit Sample Business in Pune."
+        "title": "Contact",
+        "description": "Call or WhatsApp Handi Theory, Koramangala, Bengaluru, for orders, bulk orders and catering."
       },
       "header": {
         "title": "Contact us",
-        "subtitle": "We usually reply within an hour on working days."
+        "subtitle": "Orders are fastest on WhatsApp. For bulk orders, office lunches and parties, send us a message."
       },
+      "sections": [
+        "contactMain",
+        "map"
+      ],
       "form": {
-        "title": "Send us a message",
-        "subtitle": "Share a few details and we will get back to you."
+        "title": "Send a message",
+        "subtitle": "Bulk orders of 25+ meals need a day's notice."
       },
+      "topics": [
+        "Office or bulk order",
+        "Party catering",
+        "Feedback on an order",
+        "Franchise or partnership"
+      ],
       "info": {
-        "title": "Reach us directly"
+        "title": "Kitchen details"
       },
       "map": {
-        "title": "Find us"
+        "title": "Find the Koramangala kitchen"
       }
+    },
+    "qrMenu": {
+      "seo": {
+        "title": "Printable QR menu",
+        "description": "One-page printable menu with a QR code to order online."
+      },
+      "header": {
+        "title": "Menu",
+        "subtitle": "Scan the code to order on WhatsApp. Prices include GST."
+      },
+      "note": "Prices include GST. Packaging ₹15 per order. Menu and prices may change."
     }
   },
   "ui": {
@@ -267,7 +554,6 @@
     "getDirections": "Get directions",
     "learnMore": "Learn more",
     "viewAll": "View all",
-    "backToServices": "All services",
     "sampleBadge": "Sample",
     "externalLinkSuffix": "(opens in a new tab)",
     "contactInfo": {
@@ -291,9 +577,6 @@
       "note": "The map is loaded from Google Maps only when you click.",
       "iframeTitle": "Map showing our location"
     },
-    "video": {
-      "play": "Play video"
-    },
     "cookie": {
       "message": "We use only essential cookies and local storage to run this site. Embedded maps and videos load only when you click them.",
       "accept": "OK",
@@ -305,37 +588,39 @@
         "name": "Your name",
         "phone": "Phone number",
         "email": "Email",
-        "service": "Service",
-        "message": "How can we help?",
+        "service": "Topic",
+        "message": "Your message",
         "consent": "I agree to be contacted about my enquiry and accept the privacy policy."
       },
       "placeholders": {
         "name": "Full name",
         "phone": "+91 98765 43210",
         "email": "you@example.com",
-        "message": "Tell us a little about what you need"
+        "message": "For example: lunch for 40 people at our office in HSR Layout on Friday"
       },
       "optional": "optional",
-      "selectService": "Not sure yet",
+      "selectService": "General question",
       "submit": "Send message",
       "submitting": "Sending…",
       "successTitle": "Thank you!",
-      "successMessage": "Your message has been received. We will get back to you shortly.",
-      "errorMessage": "Something went wrong. Please try again, or call or WhatsApp us.",
+      "successMessage": "Thanks, your message has reached us. We reply within an hour between 11 am and 11 pm.",
+      "errorMessage": "Something went wrong. Please try again, or WhatsApp us.",
       "errors": {
         "required": "This field is required.",
         "invalidEmail": "Please enter a valid email address.",
         "invalidPhone": "Please enter a valid phone number.",
         "tooShort": "This is too short.",
         "tooLong": "This is too long.",
-        "consent": "Please accept to continue."
+        "consent": "Please accept to continue.",
+        "pastDate": "Please choose today or a later date."
       }
     },
     "footer": {
       "contact": "Contact",
       "legal": "Legal",
       "followUs": "Follow us",
-      "gstin": "GSTIN"
+      "gstin": "GSTIN",
+      "fssai": "FSSAI Lic. No."
     },
     "legal": {
       "lastUpdated": "Last updated"
@@ -345,6 +630,170 @@
       "title": "Page not found",
       "message": "The page you are looking for does not exist or has moved.",
       "cta": "Back to home"
+    },
+    "diet": {
+      "veg": "Vegetarian",
+      "non-veg": "Non-vegetarian",
+      "egg": "Contains egg"
+    },
+    "badges": {
+      "bestseller": "Bestseller",
+      "spicy": "Spicy",
+      "new": "New",
+      "chef-special": "Chef's special",
+      "jain": "Jain option"
+    },
+    "menu": {
+      "categoriesLabel": "Menu categories",
+      "allCategories": "All",
+      "searchLabel": "Search the menu",
+      "searchPlaceholder": "Biryani, paneer, naan…",
+      "dietLabel": "Diet",
+      "dietAll": "All",
+      "vegOnly": "Veg only",
+      "nonVegOnly": "Non-veg",
+      "tagsLabel": "Filter by",
+      "clearFilters": "Clear filters",
+      "resultCount": "{count} dishes",
+      "noResults": "No dishes match. Try another word or clear the filters.",
+      "quickView": "View details",
+      "serves": "Serves {count}",
+      "kcal": "{count} kcal",
+      "spiceLevel": "Spice level",
+      "soldOut": "Sold out today",
+      "addAria": "Add {item} to cart"
+    },
+    "cart": {
+      "title": "Your order",
+      "openAria": "Open cart, {count} items",
+      "emptyTitle": "Your cart is empty",
+      "emptyText": "Add a few dishes from the menu and they will show up here.",
+      "browseMenu": "Browse the menu",
+      "add": "Add",
+      "added": "Added",
+      "increase": "One more {item}",
+      "decrease": "One less {item}",
+      "remove": "Remove",
+      "clear": "Clear cart",
+      "itemCount": "{count} items",
+      "viewCart": "View cart",
+      "subtotal": "Subtotal",
+      "deliveryFee": "Delivery",
+      "packaging": "Packaging",
+      "free": "Free",
+      "total": "Total",
+      "minOrder": "Add {amount} more for delivery (minimum order {min}).",
+      "freeDeliveryHint": "Add {amount} more for free delivery.",
+      "modeLabel": "How would you like it?",
+      "modes": {
+        "delivery": "Delivery",
+        "pickup": "Pickup"
+      },
+      "readyIn": "Ready in {time}",
+      "details": "Your details",
+      "labels": {
+        "name": "Name",
+        "phone": "Phone",
+        "address": "Delivery address",
+        "notes": "Notes for the kitchen"
+      },
+      "placeholders": {
+        "name": "Full name",
+        "phone": "+91 98765 43210",
+        "address": "Flat, building, street, area",
+        "notes": "Less spicy, no onion, ring the bell…"
+      },
+      "checkout": "Send order on WhatsApp",
+      "checkoutNote": "No online payment. We confirm on WhatsApp with the delivery time; pay by UPI or cash.",
+      "preorderNote": "We are closed right now. Send your order and we will confirm it as soon as the kitchen opens.",
+      "missing": "Please fill in your name, phone and address.",
+      "message": {
+        "greeting": "Hi {name}, I'd like to order:",
+        "line": "{qty} × {item} – {amount}",
+        "mode": "Order type: {mode}",
+        "subtotal": "Subtotal: {amount}",
+        "deliveryFee": "Delivery: {amount}",
+        "packaging": "Packaging: {amount}",
+        "total": "Total: {amount}",
+        "customer": "Name: {value}",
+        "phone": "Phone: {value}",
+        "address": "Address: {value}",
+        "notes": "Notes: {value}",
+        "closing": "Please confirm the order and delivery time. Thank you!"
+      }
+    },
+    "hours": {
+      "openNow": "Open now · until {time}",
+      "closedNow": "Kitchen closed right now",
+      "opensAt": "Opens {day} at {time}",
+      "opensToday": "Opens today at {time}",
+      "today": "Today",
+      "preorder": "You can still send a pre-order."
+    },
+    "offers": {
+      "code": "Code",
+      "copy": "Copy code",
+      "copied": "Copied",
+      "minOrder": "On orders above {amount}",
+      "terms": "Terms",
+      "apply": "Order now"
+    },
+    "reserve": {
+      "labels": {
+        "date": "Date",
+        "time": "Time",
+        "guests": "Guests",
+        "occasion": "Occasion",
+        "requests": "Special requests"
+      },
+      "placeholders": {
+        "requests": "Allergies, Jain menu, a birthday message on the dessert…"
+      },
+      "selectTime": "Choose a time",
+      "selectOccasion": "No occasion",
+      "timeSlots": [
+        "7:00 pm",
+        "7:30 pm",
+        "8:00 pm",
+        "8:30 pm",
+        "9:00 pm",
+        "9:30 pm"
+      ],
+      "occasions": [
+        "Birthday",
+        "Anniversary",
+        "Date night",
+        "Family dinner",
+        "Work dinner"
+      ],
+      "minGuests": 1,
+      "maxGuests": 20,
+      "submit": "Request booking",
+      "submitting": "Sending…",
+      "successTitle": "Booking requested",
+      "successMessage": "Thanks {name}! We have your request for {guests} on {date} at {time}. We confirm on WhatsApp within the hour.",
+      "referenceLabel": "Reference",
+      "startOver": "Make another booking"
+    },
+    "locations": {
+      "deliveryAreas": "Delivers to",
+      "deliveryTime": "Delivery time",
+      "modes": {
+        "delivery": "Delivery",
+        "pickup": "Pickup",
+        "dineIn": "Chef's table"
+      },
+      "hours": "Kitchen hours"
+    },
+    "qr": {
+      "print": "Print this menu",
+      "scanTitle": "Scan to order",
+      "scanText": "Point your phone camera at the code to open the menu and order on WhatsApp.",
+      "qrAlt": "QR code linking to {url}"
+    },
+    "reviews": {
+      "basedOn": "Based on {count} reviews",
+      "rating": "{count} out of 5 stars"
     }
   }
 }

@@ -1,5 +1,38 @@
 [
-  { "name": "Priya S.", "location": "Kothrud", "quote": "On time, polite and the price was exactly what they quoted. Highly recommended.", "rating": 5, "sample": true },
-  { "name": "Amit K.", "location": "Baner", "quote": "Booked on WhatsApp in the morning and the job was done the same afternoon.", "rating": 5, "sample": true },
-  { "name": "Sneha R.", "location": "Viman Nagar", "quote": "Clear explanations and great follow-up. We have signed up for the annual plan.", "rating": 4, "sample": true }
+  {
+    "name": "Ananya R.",
+    "location": "HSR Layout",
+    "quote": "The chicken dum biryani actually tastes like it was cooked on dum, not reheated. Arrived hot, packed well, and the salan is excellent.",
+    "rating": 5,
+    "dish": "chicken-dum-biryani",
+    "date": "Nov 2026",
+    "sample": true
+  },
+  {
+    "name": "Karthik S.",
+    "location": "Koramangala",
+    "quote": "Ordering on WhatsApp is faster than the apps. They confirmed in two minutes and the butter chicken was at my door in 35.",
+    "rating": 5,
+    "dish": "butter-chicken",
+    "date": "Oct 2026",
+    "sample": true
+  },
+  {
+    "name": "Meera & family",
+    "location": "Bellandur",
+    "quote": "The family handi fed five of us. Kids loved the paneer butter masala. Free phirni on a Sunday was a nice touch.",
+    "rating": 4,
+    "dish": "family-biryani-handi",
+    "date": "Oct 2026",
+    "sample": true
+  },
+  {
+    "name": "Rohit P.",
+    "location": "BTM Layout",
+    "quote": "Our office orders the ₹199 rajma bowl every week. Honest portions and never too oily.",
+    "rating": 5,
+    "dish": "rajma-chawal-bowl",
+    "date": "Sep 2026",
+    "sample": true
+  }
 ]

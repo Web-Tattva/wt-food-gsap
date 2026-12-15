@@ -1,3 +1,5 @@
+import { CartButton } from "@/components/features/cart/cart-button";
+import { ClosedBanner } from "@/components/features/closed-banner";
 import { Button, Container, SmartLink } from "@/components/primitives";
 import { ThemeToggle } from "@/components/theme/theme-toggle";
 import type { Site } from "@/lib/schema";
@@ -10,17 +12,18 @@ import { SiteLogo } from "./site-logo";
 export function Header({ site }: { site: Site }) {
   const { ui, nav } = site;
   return (
-    <header className="sticky top-0 z-40 border-b bg-background/95">
-      <Container className="flex h-header items-center justify-between gap-4">
+    <header className="sticky top-0 z-40 border-b bg-background">
+      <Container className="flex h-header items-center justify-between gap-3">
         <SiteLogo site={site} homeLabel={ui.home} preload />
 
-        <nav aria-label={ui.menuTitle} className="hidden lg:block">
-          <NavLinks links={nav.main} className="flex items-center gap-1" externalLabel={ui.externalLinkSuffix} />
+        <nav aria-label={ui.menuTitle} className="hidden xl:block">
+          <NavLinks links={nav.main} className="flex items-center gap-0.5" externalLabel={ui.externalLinkSuffix} />
         </nav>
 
         <div className="flex items-center gap-1">
           {site.features.themeToggle ? <ThemeToggle label={ui.toggleTheme} /> : null}
-          <Button asChild className="ml-2 hidden h-10 lg:inline-flex">
+          <CartButton label={ui.cart.openAria} />
+          <Button asChild className="ml-2 hidden h-10 rounded-full px-5 sm:inline-flex">
             <SmartLink href={nav.cta.href} externalLabel={ui.externalLinkSuffix}>
               {nav.cta.label}
             </SmartLink>
@@ -37,6 +40,9 @@ export function Header({ site }: { site: Site }) {
           />
         </div>
       </Container>
+      {site.features.closedBanner ? (
+        <ClosedBanner hours={site.contact.hours} timezone={site.contact.timezone} labels={ui.hours} days={ui.days} />
+      ) : null}
     </header>
   );
 }
