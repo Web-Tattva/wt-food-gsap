@@ -19,8 +19,8 @@ export function ProcessSteps({ copy, steps, tone, id }: ProcessStepsProps) {
         <span aria-hidden="true" className="absolute top-7 right-[12%] left-[12%] hidden h-0.5 bg-border lg:block" />
         {steps.map((step, i) => (
           <li key={step.title} className="relative">
-            <Reveal className="flex flex-col items-start gap-3 lg:items-center lg:text-center">
-              <span className="relative flex size-14 items-center justify-center rounded-full border-4 border-background bg-primary text-primary-foreground shadow-sm">
+            <Reveal className="group flex flex-col items-start gap-3 lg:items-center lg:text-center">
+              <span className="relative flex size-14 items-center justify-center rounded-full border-4 border-background bg-primary text-primary-foreground shadow-sm transition-transform duration-200 group-hover:scale-105">
                 <Icon name={step.icon} className="size-6" />
                 <span className="absolute -top-1 -right-1 flex size-6 items-center justify-center rounded-full bg-background text-xs font-bold text-primary shadow-sm">
                   {i + 1}

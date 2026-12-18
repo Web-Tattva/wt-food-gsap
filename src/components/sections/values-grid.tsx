@@ -7,7 +7,10 @@ export function ValuesGrid({ items }: { items: Value[] }) {
   return (
     <Grid cols={3}>
       {items.map((item) => (
-        <Reveal key={item.title} className="flex flex-col items-center gap-3 text-center">
+        <Reveal
+          key={item.title}
+          className="flex flex-col items-center gap-3 rounded-2xl border border-border/60 bg-card/60 p-6 text-center transition-colors duration-200 hover:border-border hover:bg-card"
+        >
           <span className="flex size-14 items-center justify-center rounded-full bg-accent text-primary">
             <Icon name={item.icon} className="size-7" />
           </span>
